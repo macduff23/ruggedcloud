@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Rugged Manifesto — ruggedcloud</title>
+<meta name="description" content="The Rugged Manifesto and Rugged Software material: software that is available, survivable, defensible, secure, and resilient.">
+<style>
+:root{color-scheme:dark;--bg:#14131a;--panel:#1d1b26;--line:#332f42;--text:#f4f2f8;--muted:#a9a4b8;--red:#ff5f6d;--amber:#f7c948;--cyan:#8be9fd}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,#1b1825 0,var(--bg) 380px);color:var(--text);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,sans-serif}
+a{color:var(--amber);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:820px;margin:0 auto;padding:0 24px}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;letter-spacing:.04em;font-size:17px}.brand span{color:var(--red)}
+nav a{color:var(--muted);font-size:14px;margin-left:18px}
+.hero{padding:64px 0 40px}
+.tag{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--red);font-weight:700}
+h1{font-size:clamp(34px,6vw,54px);line-height:1.06;letter-spacing:-.03em;margin:10px 0 16px}
+.lead{color:var(--muted);font-size:18px;max-width:640px;margin:0}
+.manifesto{margin:30px 0 0;padding:30px 32px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--red);border-radius:12px}
+.manifesto p{margin:0 0 20px;font-size:clamp(18px,2.4vw,22px);line-height:1.5;font-weight:600;letter-spacing:-.01em}
+.manifesto p:last-child{margin:0;color:var(--amber)}
+section{padding:34px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(22px,3vw,28px);letter-spacing:-.02em;margin:0 0 12px}
+section p{color:var(--muted);margin:0 0 14px}
+section p strong{color:var(--text)}
+.credit{font-size:14px;color:var(--muted);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-top:18px}
+footer{border-top:1px solid var(--line);padding:28px 0 44px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">RUGGED<span>.</span>CLOUD</div>
+    <nav><a href="#manifesto">Manifesto</a><a href="#about">About</a><a href="https://github.com/macduff23/ruggedcloud">GitHub</a></nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="tag">Software that holds under pressure</div>
+      <h1>The Rugged Manifesto</h1>
+      <p class="lead">Rugged is a culture: software development that stays available, survivable, defensible, secure, and resilient over time.</p>
+      <div class="manifesto" id="manifesto">
+        <p>I am rugged and, more importantly, my code is rugged.</p>
+        <p>I recognize that software has become a foundation of our modern world.</p>
+        <p>I recognize the awesome responsibility that comes with this foundational role.</p>
+        <p>I recognize that my code will be used in ways I cannot anticipate, in ways it was not designed, and for longer than it was ever intended.</p>
+        <p>I recognize that my code will be attacked by talented and persistent adversaries who threaten our physical, economic, and national security.</p>
+        <p>I recognize these things — and I choose to be rugged.</p>
+        <p>I am rugged because I refuse to be a source of vulnerability or weakness.</p>
+        <p>I am rugged because I assure my code will support its mission.</p>
+        <p>I am rugged because my code can face these challenges and persist in spite of them.</p>
+        <p>I am rugged, not because it is easy, but because it is necessary and I am up for the challenge.</p>
+      </div>
+      <p class="credit">Created by Joshua Corman, David Rice, and Jeff Williams in 2010. Published under the <a href="LICENSE">Creative Commons Attribution-Share Alike 3.0 License</a>.</p>
+    </div>
+
+    <section id="about">
+      <h2>What is Rugged?</h2>
+      <p>“Rugged” describes software development organizations that have a culture of rapidly evolving their ability to create available, survivable, defensible, secure, and resilient software. Rugged organizations use competition, cooperation, and experimentation to learn and improve rather than making the same mistakes over and over. They actively seek out threats and create defenses before they are a problem.</p>
+      <p>Rugged software is well-protected against attacks. It can also analyze itself, report its own security status, detect attacks in progress, and respond appropriately.</p>
+      <p><strong>Rugged is not a technology, process model, SDLC, or organizational structure.</strong> It is not the same as secure. Secure is a state at one point in time. Rugged describes staying ahead of the threat over time.</p>
+    </section>
+
+    <section>
+      <h2>Why Rugged?</h2>
+      <p>Reactive security cannot scale. Fixing holes without strong defenses against the threats that matter does not make sense. Many teams patch symptoms and keep introducing the same vulnerabilities again and again. Security activities often do not connect to business goals, create no lasting value, and are repeated from scratch later.</p>
+      <p>Rugged starts with culture: the people, process, technology, and organization that create the code. Culture produces secure code as a byproduct.</p>
+    </section>
+
+    <section>
+      <h2>How do I start?</h2>
+      <p>Capture your security story. It does not have to be complete, accurate, or legible. A concrete story lets you add, delete, rethink, and refactor. Show it to many people. Start with what matters most to your business: what outcomes can you not afford? List the threat agents that might attack you, think about the harm they can cause, and prioritize by severity.</p>
+      <p>Rugged works with Waterfall, Agile, and DevOps. It does not specify a process or practice.</p>
+    </section>
+
+    <section>
+      <h2>History</h2>
+      <p>Rugged Software was created by Joshua Corman, David Rice, and Jeff Williams in 2010. The Rugged Handbook (2012) was a collaboration including Ramesh Balasubramanian, Justin Berman, John Bernero, Nick Coblentz, Josh Corman, Gene Kim, Jason Li, Randy Meyers, John Pavone, Ken van Wyk, John Wilander, Jeff Williams, and Chris Wysopal.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div>ruggedcloud · The Rugged Manifesto &amp; Rugged Software material · CC BY-SA 3.0</div>
+    <div>Published by <a href="https://hoan.cloud">hoan.cloud</a> · keep it fossy!</div>
+  </footer>
+</div>
+</body>
+</html>
